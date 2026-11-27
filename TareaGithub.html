@@ -59,6 +59,49 @@
     mensaje.style.fontWeight = "bold";
 };
 
+// Cambio automático de colores
+
+const colores = [
+    "#121212",
+    "#b00000",
+    "#650099"
+];
+
+let posicionColor = 0;
+
+setInterval(function() {
+    document.body.style.backgroundColor =
+        colores[posicionColor];
+
+    posicionColor++;
+
+    if (posicionColor >= colores.length) {
+        posicionColor = 0;
+    }
+}, 1000);
+
+
+// Fuegos artificiales pequeños
+
+function crearFuego() {
+    const fuego = document.createElement("div");
+
+    fuego.className = "fuego";
+
+    fuego.style.left =
+        Math.random() * window.innerWidth + "px";
+
+    fuego.style.top =
+        Math.random() * window.innerHeight + "px";
+
+    document.body.appendChild(fuego);
+
+    setTimeout(function() {
+        fuego.remove();
+    }, 1000);
+}
+
+setInterval(crearFuego, 500);
 </script>
 
 
