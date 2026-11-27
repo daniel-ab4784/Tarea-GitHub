@@ -127,8 +127,30 @@ body::after {
     </div>
 
 <script>
-        // El programador JS insertará su código aquí
+        document.getElementById("btnSaludar").onclick = function () {
 
+    let nombre = document.getElementById("nombreUsuario").value.trim();
+    let mensaje = document.getElementById("mensaje");
+
+    if (nombre.toLowerCase() === "steven padilla") {
+        mensaje.textContent = "¡Viva la Liga Deportiva Alajuelense! ❤️🖤";
+        mensaje.style.color = "red";
+
+    } else if (nombre.toLowerCase() === "alexander bemjamin") {
+        mensaje.textContent = "¡Viva Deportivo Saprissa! 💜";
+        mensaje.style.color = "#b366ff";
+
+    } else if (nombre === "") {
+        mensaje.textContent = "Por favor, ingresa tu nombre.";
+        mensaje.style.color = "white";
+
+    } else {
+        mensaje.textContent = "¡Hola, " + nombre + "!";
+        mensaje.style.color = "white";
+    }
+
+    mensaje.style.fontWeight = "bold";
+};
 
 </script>
 
