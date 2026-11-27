@@ -56,7 +56,51 @@
         margin-top: 20px;
         color: white;
     }
+body::before,
+body::after {
+    content: "✦";
+    position: fixed;
+    top: 0;
+    left: 0;
+    font-size: 18px;
+    color: white;
+    pointer-events: none;
+    animation: estrellas 3s infinite alternate;
+    text-shadow:
+        10vw 15vh white,
+        25vw 30vh red,
+        40vw 10vh white,
+        65vw 20vh red,
+        85vw 15vh white,
+        15vw 60vh red,
+        30vw 85vh white,
+        70vw 75vh red,
+        90vw 50vh white,
+        80vw 90vh red,
+        50vw 90vh white,
+        5vw 40vh white;
+}
 
+body::after {
+    font-size: 10px;
+    top: 5vh;
+    left: 5vw;
+    animation-delay: 1.5s;
+}
+
+@keyframes estrellas {
+    0% {
+        opacity: 0.2;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.card {
+    position: relative;
+    z-index: 1;
+}
   </style>
 
 </head>
