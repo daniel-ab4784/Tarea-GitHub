@@ -101,6 +101,37 @@ body::after {
     position: relative;
     z-index: 1;
 }
+/* Fuegos artificiales pequeños */
+
+.fuego {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: red;
+    pointer-events: none;
+    animation: explosion 1s forwards;
+    box-shadow:
+        8px 0 white,
+        -8px 0 red,
+        0 8px gold,
+        0 -8px white,
+        6px 6px red,
+        -6px -6px gold,
+        6px -6px white,
+        -6px 6px red;
+}
+
+@keyframes explosion {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
   </style>
 
 </head>
